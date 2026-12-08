@@ -1,0 +1,428 @@
+{
+  "entrypoint": "index.mjs",
+  "compatibilityDate": "2026-11-13",
+  "modules": [
+    {
+      "name": "index.mjs",
+      "type": "esm",
+      "path": ".output/server/index.mjs"
+    },
+    {
+      "name": "_chunks/ssr-renderer.mjs",
+      "type": "esm",
+      "path": ".output/server/_chunks/ssr-renderer.mjs"
+    },
+    {
+      "name": "_libs/@dnd-kit/core+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@dnd-kit/core+[...].mjs"
+    },
+    {
+      "name": "_libs/@floating-ui/core+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@floating-ui/core+[...].mjs"
+    },
+    {
+      "name": "_libs/@floating-ui/dom+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@floating-ui/dom+[...].mjs"
+    },
+    {
+      "name": "_libs/@radix-ui/react-alert-dialog+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@radix-ui/react-alert-dialog+[...].mjs"
+    },
+    {
+      "name": "_libs/@radix-ui/react-popper+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@radix-ui/react-popper+[...].mjs"
+    },
+    {
+      "name": "_libs/@radix-ui/react-roving-focus+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@radix-ui/react-roving-focus+[...].mjs"
+    },
+    {
+      "name": "_libs/@radix-ui/react-select+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@radix-ui/react-select+[...].mjs"
+    },
+    {
+      "name": "_libs/@supabase/storage-js+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@supabase/storage-js+[...].mjs"
+    },
+    {
+      "name": "_libs/@tanstack/react-router+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@tanstack/react-router+[...].mjs"
+    },
+    {
+      "name": "_libs/@tanstack/router-core+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@tanstack/router-core+[...].mjs"
+    },
+    {
+      "name": "_libs/@tiptap/core+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@tiptap/core+[...].mjs"
+    },
+    {
+      "name": "_libs/@tiptap/extension-horizontal-rule+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@tiptap/extension-horizontal-rule+[...].mjs"
+    },
+    {
+      "name": "_libs/@tiptap/extension-link+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@tiptap/extension-link+[...].mjs"
+    },
+    {
+      "name": "_libs/@tiptap/extensions+[...].mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/@tiptap/extensions+[...].mjs"
+    },
+    {
+      "name": "_libs/class-variance-authority+clsx.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/class-variance-authority+clsx.mjs"
+    },
+    {
+      "name": "_libs/dnd-kit__accessibility+react.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/dnd-kit__accessibility+react.mjs"
+    },
+    {
+      "name": "_libs/dnd-kit__sortable.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/dnd-kit__sortable.mjs"
+    },
+    {
+      "name": "_libs/dompurify.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/dompurify.mjs"
+    },
+    {
+      "name": "_libs/fast-equals+tiptap__react.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/fast-equals+tiptap__react.mjs"
+    },
+    {
+      "name": "_libs/floating-ui__react-dom.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/floating-ui__react-dom.mjs"
+    },
+    {
+      "name": "_libs/h3-v2+rou3+srvx.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/h3-v2+rou3+srvx.mjs"
+    },
+    {
+      "name": "_libs/h3+rou3+srvx.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/h3+rou3+srvx.mjs"
+    },
+    {
+      "name": "_libs/hookable.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/hookable.mjs"
+    },
+    {
+      "name": "_libs/lucide-react.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/lucide-react.mjs"
+    },
+    {
+      "name": "_libs/radix-ui__number.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/radix-ui__number.mjs"
+    },
+    {
+      "name": "_libs/radix-ui__primitive.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/radix-ui__primitive.mjs"
+    },
+    {
+      "name": "_libs/radix-ui__react-collection.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/radix-ui__react-collection.mjs"
+    },
+    {
+      "name": "_libs/radix-ui__react-direction.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/radix-ui__react-direction.mjs"
+    },
+    {
+      "name": "_libs/radix-ui__react-label.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/radix-ui__react-label.mjs"
+    },
+    {
+      "name": "_libs/radix-ui__react-switch.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/radix-ui__react-switch.mjs"
+    },
+    {
+      "name": "_libs/radix-ui__react-tabs.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/radix-ui__react-tabs.mjs"
+    },
+    {
+      "name": "_libs/sonner.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/sonner.mjs"
+    },
+    {
+      "name": "_libs/supabase__auth-js.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/supabase__auth-js.mjs"
+    },
+    {
+      "name": "_libs/supabase__functions-js.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/supabase__functions-js.mjs"
+    },
+    {
+      "name": "_libs/supabase__phoenix.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/supabase__phoenix.mjs"
+    },
+    {
+      "name": "_libs/supabase__postgrest-js.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/supabase__postgrest-js.mjs"
+    },
+    {
+      "name": "_libs/supabase__realtime-js+unenv.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/supabase__realtime-js+unenv.mjs"
+    },
+    {
+      "name": "_libs/supabase__supabase-js.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/supabase__supabase-js.mjs"
+    },
+    {
+      "name": "_libs/tailwind-merge.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tailwind-merge.mjs"
+    },
+    {
+      "name": "_libs/tanstack__history.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tanstack__history.mjs"
+    },
+    {
+      "name": "_libs/tanstack__query-core.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tanstack__query-core.mjs"
+    },
+    {
+      "name": "_libs/tanstack__react-query.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tanstack__react-query.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-blockquote.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-blockquote.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-bold.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-bold.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-code-block.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-code-block.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-code.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-code.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-document.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-document.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-hard-break.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-hard-break.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-heading.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-heading.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-italic.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-italic.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-list.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-list.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-paragraph.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-paragraph.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-strike.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-strike.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-text-align.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-text-align.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-text-style.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-text-style.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-text.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-text.mjs"
+    },
+    {
+      "name": "_libs/tiptap__extension-underline.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__extension-underline.mjs"
+    },
+    {
+      "name": "_libs/tiptap__starter-kit.mjs",
+      "type": "esm",
+      "path": ".output/server/_libs/tiptap__starter-kit.mjs"
+    },
+    {
+      "name": "_runtime.mjs",
+      "type": "esm",
+      "path": ".output/server/_runtime.mjs"
+    },
+    {
+      "name": "_ssr/admin-C-F9uHKz.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/admin-C-F9uHKz.mjs"
+    },
+    {
+      "name": "_ssr/button-PwNqyxv_.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/button-PwNqyxv_.mjs"
+    },
+    {
+      "name": "_ssr/caffetteria-D2J9MNTX.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/caffetteria-D2J9MNTX.mjs"
+    },
+    {
+      "name": "_ssr/client-B81si1RY.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/client-B81si1RY.mjs"
+    },
+    {
+      "name": "_ssr/cms-BLrc51e2.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/cms-BLrc51e2.mjs"
+    },
+    {
+      "name": "_ssr/contacts-uTDb5fq8.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/contacts-uTDb5fq8.mjs"
+    },
+    {
+      "name": "_ssr/contatti-BD3xx2nt.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/contatti-BD3xx2nt.mjs"
+    },
+    {
+      "name": "_ssr/createCsrfMiddleware-B2To0gPJ.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/createCsrfMiddleware-B2To0gPJ.mjs"
+    },
+    {
+      "name": "_ssr/drink-BES6U_S_.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/drink-BES6U_S_.mjs"
+    },
+    {
+      "name": "_ssr/empty-plugin-adapters-D9UWiqvJ.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/empty-plugin-adapters-D9UWiqvJ.mjs"
+    },
+    {
+      "name": "_ssr/menu-D1c4hNac.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/menu-D1c4hNac.mjs"
+    },
+    {
+      "name": "_ssr/MenuPageView-BDmlHXKV.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/MenuPageView-BDmlHXKV.mjs"
+    },
+    {
+      "name": "_ssr/MenuSection-CVlhC0XY.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/MenuSection-CVlhC0XY.mjs"
+    },
+    {
+      "name": "_ssr/p._slug-DgCsiEhK.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/p._slug-DgCsiEhK.mjs"
+    },
+    {
+      "name": "_ssr/p._slug-O0NZYMAi.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/p._slug-O0NZYMAi.mjs"
+    },
+    {
+      "name": "_ssr/RichText-BQ_FoH7A.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/RichText-BQ_FoH7A.mjs"
+    },
+    {
+      "name": "_ssr/router-CXFjY2s_.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/router-CXFjY2s_.mjs"
+    },
+    {
+      "name": "_ssr/routes-CRXeb0Jv.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/routes-CRXeb0Jv.mjs"
+    },
+    {
+      "name": "_ssr/server-u_G-NKGS.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/server-u_G-NKGS.mjs"
+    },
+    {
+      "name": "_ssr/ssr.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/ssr.mjs"
+    },
+    {
+      "name": "_ssr/start-BJPzXc5t.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/start-BJPzXc5t.mjs"
+    },
+    {
+      "name": "_ssr/vini-Ya8daV_R.mjs",
+      "type": "esm",
+      "path": ".output/server/_ssr/vini-Ya8daV_R.mjs"
+    },
+    {
+      "name": "_tanstack-start-manifest_v-HjTpUN2n.mjs",
+      "type": "esm",
+      "path": ".output/server/_tanstack-start-manifest_v-HjTpUN2n.mjs"
+    }
+  ],
+  "assetsDirectory": ".output/public",
+  "spa": false
+}
